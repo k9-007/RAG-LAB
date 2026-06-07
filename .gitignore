@@ -1,35 +1,6 @@
-# Data (large / licensed - do not commit)
-data/*.pdf
-data/*.PDF
-
-# Reports (proprietary - do not commit)
-reports/
-*.html
-
-# Vector DB / model caches
-chroma/
-.chroma/
-*.gguf
-.cache/
-
-# Python
-__pycache__/
-*.py[cod]
-*.egg-info/
-.eggs/
-build/
-dist/
-
-# Virtual environments
 .venv/
-venv/
-env/
-
-# Jupyter
-.ipynb_checkpoints/
-
-# OS / editor
+__pycache__/
+*.pyc
+.env
 .DS_Store
-Thumbs.db
-.idea/
-.vscode/
+.pytest_cache/
